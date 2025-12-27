@@ -1,5 +1,5 @@
 # TP 5 Mobile – Flutter
-## MVVM & BLoC – Gestion d’état
+## MVVM & BLoC 
 
 
 ##  Partie 1 : MVVM
@@ -50,8 +50,6 @@ Un écran d’accueil (`HomeView`) permet de choisir :
 - la version **MVVM**
 - la version **BLoC**
 
-Cela permet une comparaison claire entre les deux approches.
-
 ---
 
 ## Conclusion
@@ -62,4 +60,3 @@ La version BLoC repose sur un flux unidirectionnel basé sur des événements et
 
 L’architecture BLoC est plus adaptée aux applications complexes grâce à sa structure claire et prévisible, tandis que MVVM reste une solution simple et efficace pour des applications de taille moyenne.  
 
----
